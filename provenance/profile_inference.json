@@ -1,0 +1,24 @@
+{
+  "version": "F0",
+  "issued_utc": "2026-11-09T00:07:09.017213+00:00",
+  "protocol": "cis2026-provincial-ballots-matched-v1",
+  "target_election": "2026-11-29",
+  "forecast_sha256": "204cbc6239c9bde94c6c7228fcd4f7ebfbe3351ab2e31f103e71d61f3e9ee9c7",
+  "generation_input_sha256": "ae098e0a916b32445114bc6a4417aabec6cd3567b5d99b132fab0c430c8b74f6",
+  "model": "gpt-6.1-sol",
+  "reasoning": "medium",
+  "source_interviews": 5024,
+  "source_CIS_study": "3582",
+  "source_fieldwork_end": "2026-10-06",
+  "source_weight": "PESO",
+  "covariates": [
+    "CCAA",
+    "SEXO",
+    "EDAD (grouped)",
+    "ESTUDIOS",
+    "SITLAB",
+    "TAMUNI",
+    "PROV"
+  ],
+  "interpretation": "Observed respondent profiles; LLM outputs are model predictions, not additional human interviews."
+}

@@ -1,0 +1,9 @@
+{
+  "original_observatory_sha256": "8672ad878dec3cf8a5064d6b9b6dfe16fdbfca60470d701dfc773aa147720a93",
+  "selected_result_sha256": "dd06e92e2b9ad253c242bb52ffd5422a365574b0c97d04dc1925c8bc676443ba",
+  "selected_issued_utc": "2026-11-27T19:22:11.668621+00:00",
+  "payload_sha256": "9eee28eb86f8413a66120a9dcc4c1cdf39924112033b21c546b7b8527e88e653",
+  "payload_extraction": "Retained meta, parties, provinces, tracking, weights, history and the three selected frozen model inputs. No new respondent generation.",
+  "engine_derivation": "Frozen allocation, trend and qualitative transfer functions; local paths replaced by packaged JSON input and protocol-write side effect removed.",
+  "frontiers_scope": "52 constituencies for each of Pulso, CIS-GAD3 and CIS-40dB. Above-boundary independent allocation replay; no claim of exact observed vote margins."
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "constituencies": 52,
+  "total_seats": 350,
+  "provincial_scenario_vectors_checked": 1404,
+  "central_independent_and_rational_allocations": 208,
+  "independent_frontier_side_checks": 312,
+  "right_seats": {
+    "ATLAS": 177,
+    "PULSO": 172,
+    "CIS_GAD3": 174,
+    "CIS_40DB": 183
+  },
+  "LLM_calls": 0,
+  "randomness": "none",
+  "meaning": "Numerical reproducibility of the frozen scenarios; not an electoral accuracy or interval-coverage validation."
+}
