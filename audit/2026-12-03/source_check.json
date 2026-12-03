@@ -1,0 +1,398 @@
+{
+  "checked_utc": "2026-12-03T17:12:55.917608+00:00",
+  "sources": {
+    "advance_3587": {
+      "url": "https://www.cis.es/es/w/avance-de-resultados-del-estudio-3587-bar%C3%B3metro-de-noviembre-2026-",
+      "resolved": "https://www.cis.es/es/w/avance-de-resultados-del-estudio-3587-bar%C3%B3metro-de-noviembre-2026-",
+      "status": 200,
+      "bytes": 267103,
+      "mime": "text/html;charset=UTF-8",
+      "sha256": "a35f756440ba34937ec48830526803688d45b75d285585158db71f7e3a7a8cca",
+      "checked_utc": "2026-12-03T17:12:52.494596+00:00",
+      "same_baseline_hash": false,
+      "same_baseline_semantics": true,
+      "title": "Avance de resultados del estudio 3587 'Barómetro de noviembre 2026'"
+    },
+    "advance_3584_micro": {
+      "url": "https://www.cis.es/es/w/avance-de-resultados-del-estudio-3584-preelectoral-elecciones-generales-2026-.-fichero-de-microdatos",
+      "resolved": "https://www.cis.es/es/w/avance-de-resultados-del-estudio-3584-preelectoral-elecciones-generales-2026-.-fichero-de-microdatos",
+      "status": 200,
+      "bytes": 269634,
+      "mime": "text/html;charset=UTF-8",
+      "sha256": "42c49bd9bf098e5443fe4c81f738c292d40e017a329daee2dd8f07a46601aee2",
+      "checked_utc": "2026-12-03T17:12:52.566107+00:00",
+      "same_baseline_hash": false,
+      "same_baseline_semantics": true
+    },
+    "advances": {
+      "url": "https://www.cis.es/es/avance-de-resultados",
+      "resolved": "https://www.cis.es/es/avance-de-resultados",
+      "status": 200,
+      "bytes": 423078,
+      "mime": "text/html;charset=UTF-8",
+      "sha256": "e9f08bca5b8bf427f4b6982b12f298ab562c8fb5ca59049f623926ad3b44d609",
+      "checked_utc": "2026-12-03T17:12:52.721814+00:00",
+      "same_baseline_hash": false,
+      "same_baseline_semantics": false,
+      "title": "Avance de resultados",
+      "link_changes": {
+        "added": [
+          "https://www.cis.es/es/w/avance-de-resultados-del-estudio-3586-encuesta-sobre-tendencias-sociales-vi-"
+        ],
+        "removed": [
+          "https://www.cis.es/es/estudios/barometro-de-mayo-2026",
+          "https://www.cis.es/es/w/avance-de-resultados-del-estudio-3562-bar%C3%B3metro-de-mayo-2026-"
+        ]
+      }
+    },
+    "technical_index": {
+      "url": "https://www.cis.es/es/estudios/preguntas-frecuentes/informes-tecnicos",
+      "resolved": "https://www.cis.es/es/estudios/preguntas-frecuentes/informes-tecnicos",
+      "status": 200,
+      "bytes": 380392,
+      "mime": "text/html;charset=UTF-8",
+      "sha256": "b7336a09aefd4c808b2effa951094bb344a135f4da8d8ac46e30ec7c16d70c6f",
+      "checked_utc": "2026-12-03T17:12:52.602557+00:00",
+      "same_baseline_hash": false,
+      "same_baseline_semantics": true,
+      "title": "Informes técnicos"
+    },
+    "3587-multi_a-xlsx": {
+      "url": "https://www.cis.es/documents/d/guest/3587-multi_a-xlsx",
+      "resolved": "https://www.cis.es/documents/d/guest/3587-multi_a-xlsx",
+      "status": 200,
+      "bytes": 1691844,
+      "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "sha256": "38864f9b3be65456c5ababf528b236948018d74c5307abc4305893c6966aa667",
+      "checked_utc": "2026-12-03T17:12:52.945898+00:00",
+      "same_baseline_hash": true
+    },
+    "3587_estimacion-pdf": {
+      "url": "https://www.cis.es/documents/d/guest/3587_estimacion-pdf",
+      "resolved": "https://www.cis.es/documents/d/guest/3587_estimacion-pdf",
+      "status": 200,
+      "bytes": 61089,
+      "mime": "application/pdf",
+      "sha256": "1f3e9bb2545994c9e88c1f2101177ec5f4faa46994e5ce7102f8fd211190d42f",
+      "checked_utc": "2026-12-03T17:12:52.938080+00:00",
+      "same_baseline_hash": true
+    },
+    "es3587creencias_a-pdf": {
+      "url": "https://www.cis.es/documents/d/guest/es3587creencias_a-pdf",
+      "resolved": "https://www.cis.es/documents/d/guest/es3587creencias_a-pdf",
+      "status": 200,
+      "bytes": 1493344,
+      "mime": "application/pdf",
+      "sha256": "97a59f18cce93a755a487faf5a2ed4718ec8c2ae2fb49ed58ad2fdc3544a1807",
+      "checked_utc": "2026-12-03T17:12:53.079465+00:00",
+      "same_baseline_hash": true
+    },
+    "es3587mar_a-pdf": {
+      "url": "https://www.cis.es/documents/d/guest/es3587mar_a-pdf",
+      "resolved": "https://www.cis.es/documents/d/guest/es3587mar_a-pdf",
+      "status": 200,
+      "bytes": 283195,
+      "mime": "application/pdf",
+      "sha256": "6e36865f3ab9e490e785103aa6f75e03739990d1ccebb1d0835457a7c7330126",
+      "checked_utc": "2026-12-03T17:12:53.079465+00:00",
+      "same_baseline_hash": true
+    },
+    "es3587sd_a-pdf": {
+      "url": "https://www.cis.es/documents/d/guest/es3587sd_a-pdf",
+      "resolved": "https://www.cis.es/documents/d/guest/es3587sd_a-pdf",
+      "status": 200,
+      "bytes": 2046244,
+      "mime": "application/pdf",
+      "sha256": "0b2508df128359284e61c7cab4f2674661bb3901613bfcf8e0296800aed109b2",
+      "checked_utc": "2026-12-03T17:12:53.296563+00:00",
+      "same_baseline_hash": true
+    },
+    "es3587se_a-pdf": {
+      "url": "https://www.cis.es/documents/d/guest/es3587se_a-pdf",
+      "resolved": "https://www.cis.es/documents/d/guest/es3587se_a-pdf",
+      "status": 200,
+      "bytes": 2231545,
+      "mime": "application/pdf",
+      "sha256": "2aadeb95fe3a83f9edf46d72da6039cc1372e65187fb8ef640be4c92a01d40b4",
+      "checked_utc": "2026-12-03T17:12:53.394443+00:00",
+      "same_baseline_hash": true
+    },
+    "es3587vp_a-pdf": {
+      "url": "https://www.cis.es/documents/d/guest/es3587vp_a-pdf",
+      "resolved": "https://www.cis.es/documents/d/guest/es3587vp_a-pdf",
+      "status": 200,
+      "bytes": 1302684,
+      "mime": "application/pdf",
+      "sha256": "f407183d748e990d317f386fe005dc2b38630a00e586904ce181f01dcbc1c6c9",
+      "checked_utc": "2026-12-03T17:12:53.437635+00:00",
+      "same_baseline_hash": true
+    },
+    "3587_informetecnico_estimacion": {
+      "url": "https://www.cis.es/documents/d/guest/3587_informetecnico_estimacion",
+      "resolved": "https://www.cis.es/documents/d/guest/3587_informetecnico_estimacion",
+      "status": 200,
+      "bytes": 7892918,
+      "mime": "application/pdf",
+      "sha256": "c6f5c66dff96df4f8b02e51f589e35aa9d075c8e870e94d179fa9b6073c309fa",
+      "checked_utc": "2026-12-03T17:12:53.977508+00:00",
+      "same_baseline_hash": true
+    },
+    "MD3584-zip": {
+      "url": "https://www.cis.es/documents/d/guest/MD3584-zip",
+      "resolved": "https://www.cis.es/documents/d/guest/MD3584-zip",
+      "status": 200,
+      "bytes": 16155019,
+      "mime": "application/zip",
+      "sha256": "141512b1263f4b2bc7ac687b8e210d0fe940146ff0c42c8d89ff94075bb5f5cb",
+      "checked_utc": "2026-12-03T17:12:54.566334+00:00",
+      "same_baseline_hash": true
+    },
+    "gad3_page": {
+      "url": "https://www.gad3.com/barometro-abc-i-estimacion-de-voto-nacional-noviembre-2026-ii/",
+      "resolved": "https://www.gad3.com/barometro-abc-i-estimacion-de-voto-nacional-noviembre-2026-ii/",
+      "status": 200,
+      "bytes": 152751,
+      "mime": "text/html; charset=UTF-8",
+      "sha256": "63183c5166f2dee7aa5179c073392a75e57ac592a72875885e30e2155552a809",
+      "checked_utc": "2026-12-03T17:12:53.831066+00:00",
+      "same_baseline_hash": false,
+      "same_baseline_semantics": false
+    },
+    "40db_pdf": {
+      "url": "https://ep00.epimg.net/infografias/encuestas40db/2026/11-preelectoral2/PE2-cbe680f8658575bfec9654dda53767bbd334f392/2026_11_preelectoral2_voto.pdf",
+      "resolved": "https://ep00.epimg.net/infografias/encuestas40db/2026/11-preelectoral2/PE2-cbe680f8658575bfec9654dda53767bbd334f392/2026_11_preelectoral2_voto.pdf",
+      "status": 200,
+      "bytes": 1340396,
+      "mime": "application/pdf",
+      "sha256": "41598485f56cd758243eecb4c636c37ff19da25f2af727ca0c03a33f33ef05d2",
+      "checked_utc": "2026-12-03T17:12:53.888219+00:00",
+      "same_baseline_hash": true
+    },
+    "gad3_chart_csv": {
+      "url": "https://datawrapper.dwcdn.net/pEPz1/2/data.csv",
+      "resolved": "https://datawrapper.dwcdn.net/pEPz1/2/data.csv",
+      "status": 200,
+      "bytes": 2198,
+      "mime": "application/octet-stream",
+      "sha256": "d7f990f67703fbb40d12ed46049fa863364d81cbd89c4b00206e3097b81c10ff",
+      "checked_utc": "2026-12-03T17:12:54.031670+00:00",
+      "same_baseline_hash": true
+    },
+    "poll_html": {
+      "url": "https://www.eldiario.es/politica/pp-gana-minima-psoe-derecha-supera-izquierda-ultima-encuesta-29n_1_13684963.html",
+      "resolved": "https://www.eldiario.es/politica/pp-gana-minima-psoe-derecha-supera-izquierda-ultima-encuesta-29n_1_13684963.html",
+      "status": 200,
+      "bytes": 407974,
+      "mime": "text/html; charset=UTF-8",
+      "sha256": "a7565ec0a388545390f5747b7c9e5ebbe0e4714ce4dd04602708808d7d84615e",
+      "checked_utc": "2026-12-03T17:12:54.321752+00:00",
+      "same_baseline_hash": false,
+      "same_baseline_semantics": false
+    },
+    "poll_amp": {
+      "url": "https://www.eldiario.es/politica/pp-gana-minima-psoe-derecha-supera-izquierda-ultima-encuesta-29n_1_13684963.amp.html",
+      "resolved": "https://www.eldiario.es/politica/pp-gana-minima-psoe-derecha-supera-izquierda-ultima-encuesta-29n_1_13684963.amp.html",
+      "status": 200,
+      "bytes": 217088,
+      "mime": "text/html; charset=UTF-8",
+      "sha256": "e6d7c7a10e6a02933e5769a665963e96c7d7d50a8fc95a8b6c08c68155a8d908",
+      "checked_utc": "2026-12-03T17:12:54.210527+00:00",
+      "same_baseline_hash": false,
+      "same_baseline_semantics": false
+    },
+    "reestimate_html": {
+      "url": "https://www.eldiario.es/politica/calculo-alternativo-cis-da-empate-tecnico-pp-psoe-clara-mayoria-derechas_1_13686270.html",
+      "resolved": "https://www.eldiario.es/politica/calculo-alternativo-cis-da-empate-tecnico-pp-psoe-clara-mayoria-derechas_1_13686270.html",
+      "status": 200,
+      "bytes": 401322,
+      "mime": "text/html; charset=UTF-8",
+      "sha256": "dc461440a35724c6afae8d18bb2e5963be2208ac7c0670d996181b90547d139d",
+      "checked_utc": "2026-12-03T17:12:54.478111+00:00",
+      "same_baseline_hash": false,
+      "same_baseline_semantics": false
+    },
+    "chart_wmDAE": {
+      "url": "https://datawrapper.dwcdn.net/wmDAE/1/data.csv",
+      "resolved": "https://datawrapper.dwcdn.net/wmDAE/1/data.csv",
+      "status": 200,
+      "bytes": 622,
+      "mime": "application/octet-stream",
+      "sha256": "97fe457ae9ac35b78d7759bbbce8724057de8f6fef4c9752f6c24727b7446b14",
+      "checked_utc": "2026-12-03T17:12:54.452975+00:00",
+      "same_baseline_hash": true
+    },
+    "chart_0mygn": {
+      "url": "https://datawrapper.dwcdn.net/0mygn/1/data.csv",
+      "resolved": "https://datawrapper.dwcdn.net/0mygn/1/data.csv",
+      "status": 200,
+      "bytes": 619,
+      "mime": "application/octet-stream",
+      "sha256": "9e0f75bdce0c3fce6ce5ab1076c203c3b19145350880f3f57612d5e964a66442",
+      "checked_utc": "2026-12-03T17:12:54.635457+00:00",
+      "same_baseline_hash": true
+    },
+    "chart_kNEtk": {
+      "url": "https://datawrapper.dwcdn.net/kNEtk/1/data.csv",
+      "resolved": "https://datawrapper.dwcdn.net/kNEtk/1/data.csv",
+      "status": 200,
+      "bytes": 2777,
+      "mime": "application/octet-stream",
+      "sha256": "ce41ca7b93786b2e650404bcf552ae8cb2a22327262c90397514c453b5ffdf17",
+      "checked_utc": "2026-12-03T17:12:54.640668+00:00",
+      "same_baseline_hash": true
+    },
+    "chart_jCHm3": {
+      "url": "https://datawrapper.dwcdn.net/jCHm3/1/data.csv",
+      "resolved": "https://datawrapper.dwcdn.net/jCHm3/1/data.csv",
+      "status": 200,
+      "bytes": 295,
+      "mime": "application/octet-stream",
+      "sha256": "71fb792dac7b610751acc76e3d1e7cb05e0e9fd0545bd778fdf6887118636483",
+      "checked_utc": "2026-12-03T17:12:54.669876+00:00",
+      "same_baseline_hash": true
+    },
+    "chart_8VqWY": {
+      "url": "https://datawrapper.dwcdn.net/8VqWY/1/data.csv",
+      "resolved": "https://datawrapper.dwcdn.net/8VqWY/1/data.csv",
+      "status": 200,
+      "bytes": 402,
+      "mime": "application/octet-stream",
+      "sha256": "2a559a5d81e9861fc44e24f10da4c5ef6f067f4acdff7229a31e1b49f2b46f74",
+      "checked_utc": "2026-12-03T17:12:54.687387+00:00",
+      "same_baseline_hash": true
+    },
+    "chart_B8qOx": {
+      "url": "https://datawrapper.dwcdn.net/B8qOx/1/data.csv",
+      "resolved": "https://datawrapper.dwcdn.net/B8qOx/1/data.csv",
+      "status": 200,
+      "bytes": 305,
+      "mime": "application/octet-stream",
+      "sha256": "ec65f5f4d4cc29031f3837596f01d08e66840ec474c95b05ee8153162aafa8dc",
+      "checked_utc": "2026-12-03T17:12:54.719558+00:00",
+      "same_baseline_hash": true
+    },
+    "poll_arco_csv": {
+      "url": "https://datos.eldiario.es/encuestas/ateneodeldato/arco_23nov_ateneo.csv",
+      "resolved": "https://datos.eldiario.es/encuestas/ateneodeldato/arco_23nov_ateneo.csv",
+      "status": 200,
+      "bytes": 655,
+      "mime": "text/csv",
+      "sha256": "ae78406241e7e49624f330344172436d28598ac882562d3c2aee6d4fa93c0684",
+      "checked_utc": "2026-12-03T17:12:54.755224+00:00",
+      "same_baseline_hash": true
+    },
+    "transfers_html": {
+      "url": "https://datawrapper.dwcdn.net/jCHm3/1/",
+      "resolved": "https://datawrapper.dwcdn.net/jCHm3/1/",
+      "status": 200,
+      "bytes": 66244,
+      "mime": "text/html",
+      "sha256": "251b26649ba12b0240f0b2a9cdae3a8a1fd5934a18df8d938b064c1d24e32184",
+      "checked_utc": "2026-12-03T17:12:54.736379+00:00",
+      "same_baseline_hash": true,
+      "same_baseline_semantics": true
+    },
+    "reestimate_csv": {
+      "url": "https://datos.eldiario.es/encuestas/ateneodeldato/reestimacion_cis_nov_2_2026.csv",
+      "resolved": "https://datos.eldiario.es/encuestas/ateneodeldato/reestimacion_cis_nov_2_2026.csv",
+      "status": 200,
+      "bytes": 1572,
+      "mime": "text/csv",
+      "sha256": "6d414fef5716e9ba025ca0407a71c5c61a3f9d850d3aabef8c776da10aa26022",
+      "checked_utc": "2026-12-03T17:12:54.776051+00:00",
+      "same_baseline_hash": true
+    },
+    "reestimate_older_default_csv": {
+      "url": "https://datos.eldiario.es/encuestas/ateneodeldato/reestimacion_cis_nov_2026.csv",
+      "resolved": "https://datos.eldiario.es/encuestas/ateneodeldato/reestimacion_cis_nov_2026.csv",
+      "status": 200,
+      "bytes": 1386,
+      "mime": "text/csv",
+      "sha256": "851e71098a4bf43d4f20d023c33be001d3aea7dfc6b53c7ee991f3b1dc750dc6",
+      "checked_utc": "2026-12-03T17:12:54.816072+00:00",
+      "same_baseline_hash": true
+    },
+    "catalogue": {
+      "url": "https://www.cis.es/es/estudios/catalogo?catalogo=estudio&sort=publishDate-&sort=codeFormatted%2B",
+      "resolved": "https://www.cis.es/es/estudios/catalogo?catalogo=estudio&sort=publishDate-&sort=codeFormatted%2B",
+      "status": 200,
+      "bytes": 794498,
+      "mime": "text/html;charset=UTF-8",
+      "sha256": "cbd537931531188b4bc5596618bfdb160357d628e0efcccfeb59fdb15fd23c45",
+      "checked_utc": "2026-12-03T17:12:55.634637+00:00",
+      "same_baseline_hash": null,
+      "title": "Catálogo de estudios, preguntas y series del CIS | Centro de Investigaciones Sociológicas"
+    },
+    "gad3_reports": {
+      "url": "https://www.gad3.com/informes/",
+      "resolved": "https://www.gad3.com/informes/",
+      "status": 200,
+      "bytes": 1609870,
+      "mime": "text/html; charset=UTF-8",
+      "sha256": "e0c21d84ab540e3719d5a0b9d1681b6af7df3f5454fda84e6417514370604fa4",
+      "checked_utc": "2026-12-03T17:12:55.298398+00:00",
+      "same_baseline_hash": null,
+      "title": "Publicaciones - Encuestas y barómetros - GAD3"
+    },
+    "40db_home": {
+      "url": "https://40db.es/",
+      "resolved": "https://40db.es/",
+      "status": 200,
+      "bytes": 106883,
+      "mime": "text/html; charset=UTF-8",
+      "sha256": "e8107f5cd5def0c2b6fe940a99aa911bad395dbd45fa6580f55e61e277ef819d",
+      "checked_utc": "2026-12-03T17:12:56.472008+00:00",
+      "same_baseline_hash": null,
+      "title": "HOME - 40dB"
+    },
+    "40db_despensa": {
+      "url": "https://ladespensa.40db.es/",
+      "resolved": "https://ladespensa.40db.es/",
+      "status": 200,
+      "bytes": 158452,
+      "mime": "text/html; charset=UTF-8",
+      "sha256": "8eb3f327959a47ba9cab9428dc3e9dea1ce3edf5a7c80faaa29836fa4bb58f05",
+      "checked_utc": "2026-12-03T17:12:57.681111+00:00",
+      "same_baseline_hash": null,
+      "title": "Tienda - ladespensa.40dB"
+    },
+    "interior_results": {
+      "url": "https://resultados.29neleccionesgenerales.es/",
+      "error": "HTTP Error 403: Forbidden",
+      "checked_utc": "2026-12-03T17:12:55.628329+00:00"
+    },
+    "rtve_results": {
+      "url": "https://resultados-elecciones.rtve.es/generales/2026/congreso/",
+      "resolved": "https://resultados-elecciones.rtve.es/generales/2026/congreso/",
+      "status": 200,
+      "bytes": 2057985,
+      "mime": "text/html; charset=utf-8",
+      "sha256": "e5556111a302b8d3415fc4c13d6cf4b8b4f22c0579cfd84aa66197ef8682a692",
+      "checked_utc": "2026-12-03T17:12:55.917608+00:00",
+      "same_baseline_hash": null,
+      "title": "Resultados Elecciones Generales 2026 al Congreso | 29N"
+    },
+    "rtve_status": {
+      "url": "https://www.rtve.es/noticias/20261129/resultados-elecciones-generales-2026-ultima-hora-escrutinio/17335870.shtml",
+      "resolved": "https://www.rtve.es/noticias/20261129/resultados-elecciones-generales-2026-ultima-hora-escrutinio/17335870.shtml",
+      "status": 200,
+      "bytes": 314914,
+      "mime": "text/html; charset=utf-8",
+      "sha256": "36400138e20fe52ffab465ce9fbda0c060c2af38fdca4b0e1edf85413b92d861",
+      "checked_utc": "2026-12-03T17:12:55.835243+00:00",
+      "same_baseline_hash": null,
+      "title": "Resultados elecciones generales 2026, última hora: pactos y escaños"
+    }
+  },
+  "new_study": {
+    "code": 3586,
+    "published": "2026-12-03",
+    "title": "Encuesta sobre tendencias sociales (VI)",
+    "found_on_official_advance_index": true,
+    "full_document_admission": "PENDING_ACCESS_BLOCKED_LOCAL_RUNTIME",
+    "forecast_update": false
+  },
+  "new_individual_inference": false,
+  "former_research_branch_available": false,
+  "forecast_files_modified": false
+}

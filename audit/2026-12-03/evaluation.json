@@ -1,0 +1,771 @@
+{
+  "status": "PASS_ARITHMETIC_PROVISIONAL_COMPARISON",
+  "comparability": "Forecast includes assumed CERA18%; observed excludes final CERA. Differences are provisional, not final adjudicated forecast errors.",
+  "turnout_cer_pct": 79.52058018238938,
+  "rows": [
+    {
+      "party": "PP propio",
+      "model": "ATLAS",
+      "forecast_pct": 33.51688944320326,
+      "observed_pct": 32.53225751548954,
+      "error_pp": 0.9846319277137212,
+      "forecast_seats": 147,
+      "observed_seats": 132,
+      "error_seats": 15
+    },
+    {
+      "party": "PP propio",
+      "model": "PULSO",
+      "forecast_pct": 32.25681804693343,
+      "observed_pct": 32.53225751548954,
+      "error_pp": -0.2754394685561081,
+      "forecast_seats": 142,
+      "observed_seats": 132,
+      "error_seats": 10
+    },
+    {
+      "party": "PP propio",
+      "model": "CIS_GAD3",
+      "forecast_pct": 27.039189643735973,
+      "observed_pct": 32.53225751548954,
+      "error_pp": -5.493067871753567,
+      "forecast_seats": 111,
+      "observed_seats": 132,
+      "error_seats": -21
+    },
+    {
+      "party": "PP propio",
+      "model": "CIS_40DB",
+      "forecast_pct": 29.264792603106752,
+      "observed_pct": 32.53225751548954,
+      "error_pp": -3.2674649123827884,
+      "forecast_seats": 122,
+      "observed_seats": 132,
+      "error_seats": -10
+    },
+    {
+      "party": "UPN-PP",
+      "model": "ATLAS",
+      "forecast_pct": 0.4460772969051687,
+      "observed_pct": 0.419009337361865,
+      "error_pp": 0.027067959543303655,
+      "forecast_seats": 2,
+      "observed_seats": 2,
+      "error_seats": 0
+    },
+    {
+      "party": "UPN-PP",
+      "model": "PULSO",
+      "forecast_pct": 0.42788301643132287,
+      "observed_pct": 0.419009337361865,
+      "error_pp": 0.008873679069457852,
+      "forecast_seats": 2,
+      "observed_seats": 2,
+      "error_seats": 0
+    },
+    {
+      "party": "UPN-PP",
+      "model": "CIS_GAD3",
+      "forecast_pct": 0.3623293940205843,
+      "observed_pct": 0.419009337361865,
+      "error_pp": -0.056679943341280736,
+      "forecast_seats": 2,
+      "observed_seats": 2,
+      "error_seats": 0
+    },
+    {
+      "party": "UPN-PP",
+      "model": "CIS_40DB",
+      "forecast_pct": 0.39976067978649954,
+      "observed_pct": 0.419009337361865,
+      "error_pp": -0.01924865757536548,
+      "forecast_seats": 2,
+      "observed_seats": 2,
+      "error_seats": 0
+    },
+    {
+      "party": "PSOE/PSC",
+      "model": "ATLAS",
+      "forecast_pct": 32.383699568415764,
+      "observed_pct": 28.87516918641953,
+      "error_pp": 3.508530381996234,
+      "forecast_seats": 128,
+      "observed_seats": 116,
+      "error_seats": 12
+    },
+    {
+      "party": "PSOE/PSC",
+      "model": "PULSO",
+      "forecast_pct": 32.75106353082077,
+      "observed_pct": 28.87516918641953,
+      "error_pp": 3.8758943444012424,
+      "forecast_seats": 132,
+      "observed_seats": 116,
+      "error_seats": 16
+    },
+    {
+      "party": "PSOE/PSC",
+      "model": "CIS_GAD3",
+      "forecast_pct": 30.971798405378145,
+      "observed_pct": 28.87516918641953,
+      "error_pp": 2.096629218958615,
+      "forecast_seats": 125,
+      "observed_seats": 116,
+      "error_seats": 9
+    },
+    {
+      "party": "PSOE/PSC",
+      "model": "CIS_40DB",
+      "forecast_pct": 31.65160362418473,
+      "observed_pct": 28.87516918641953,
+      "error_pp": 2.7764344377652,
+      "forecast_seats": 123,
+      "observed_seats": 116,
+      "error_seats": 7
+    },
+    {
+      "party": "Vox",
+      "model": "ATLAS",
+      "forecast_pct": 11.136269715614809,
+      "observed_pct": 16.101584349453365,
+      "error_pp": -4.965314633838556,
+      "forecast_seats": 28,
+      "observed_seats": 52,
+      "error_seats": -24
+    },
+    {
+      "party": "Vox",
+      "model": "PULSO",
+      "forecast_pct": 11.463994918459145,
+      "observed_pct": 16.101584349453365,
+      "error_pp": -4.63758943099422,
+      "forecast_seats": 28,
+      "observed_seats": 52,
+      "error_seats": -24
+    },
+    {
+      "party": "Vox",
+      "model": "CIS_GAD3",
+      "forecast_pct": 17.337252971048628,
+      "observed_pct": 16.101584349453365,
+      "error_pp": 1.2356686215952628,
+      "forecast_seats": 61,
+      "observed_seats": 52,
+      "error_seats": 9
+    },
+    {
+      "party": "Vox",
+      "model": "CIS_40DB",
+      "forecast_pct": 17.275373076448606,
+      "observed_pct": 16.101584349453365,
+      "error_pp": 1.173788726995241,
+      "forecast_seats": 59,
+      "observed_seats": 52,
+      "error_seats": 7
+    },
+    {
+      "party": "Frente Amplio, incluidas Comuns, CHA y AraMés",
+      "model": "ATLAS",
+      "forecast_pct": 4.950556290464477,
+      "observed_pct": 5.071543529092889,
+      "error_pp": -0.12098723862841165,
+      "forecast_seats": 7,
+      "observed_seats": 10,
+      "error_seats": -3
+    },
+    {
+      "party": "Frente Amplio, incluidas Comuns, CHA y AraMés",
+      "model": "PULSO",
+      "forecast_pct": 5.533732801958808,
+      "observed_pct": 5.071543529092889,
+      "error_pp": 0.4621892728659196,
+      "forecast_seats": 7,
+      "observed_seats": 10,
+      "error_seats": -3
+    },
+    {
+      "party": "Frente Amplio, incluidas Comuns, CHA y AraMés",
+      "model": "CIS_GAD3",
+      "forecast_pct": 5.818940203667276,
+      "observed_pct": 5.071543529092889,
+      "error_pp": 0.7473966745743876,
+      "forecast_seats": 8,
+      "observed_seats": 10,
+      "error_seats": -2
+    },
+    {
+      "party": "Frente Amplio, incluidas Comuns, CHA y AraMés",
+      "model": "CIS_40DB",
+      "forecast_pct": 5.119487033151355,
+      "observed_pct": 5.071543529092889,
+      "error_pp": 0.047943504058466146,
+      "forecast_seats": 7,
+      "observed_seats": 10,
+      "error_seats": -3
+    },
+    {
+      "party": "Compromís: Front Valencià",
+      "model": "ATLAS",
+      "forecast_pct": 1.1363188327462241,
+      "observed_pct": 1.3987962548186161,
+      "error_pp": -0.262477422072392,
+      "forecast_seats": 3,
+      "observed_seats": 3,
+      "error_seats": 0
+    },
+    {
+      "party": "Compromís: Front Valencià",
+      "model": "PULSO",
+      "forecast_pct": 1.1363188327462241,
+      "observed_pct": 1.3987962548186161,
+      "error_pp": -0.262477422072392,
+      "forecast_seats": 3,
+      "observed_seats": 3,
+      "error_seats": 0
+    },
+    {
+      "party": "Compromís: Front Valencià",
+      "model": "CIS_GAD3",
+      "forecast_pct": 1.1971846595573665,
+      "observed_pct": 1.3987962548186161,
+      "error_pp": -0.2016115952612496,
+      "forecast_seats": 3,
+      "observed_seats": 3,
+      "error_seats": 0
+    },
+    {
+      "party": "Compromís: Front Valencià",
+      "model": "CIS_40DB",
+      "forecast_pct": 1.0189500764015325,
+      "observed_pct": 1.3987962548186161,
+      "error_pp": -0.3798461784170837,
+      "forecast_seats": 2,
+      "observed_seats": 3,
+      "error_seats": -1
+    },
+    {
+      "party": "Podemos, listas propias",
+      "model": "ATLAS",
+      "forecast_pct": 2.3329455208930616,
+      "observed_pct": 0.32481176834418035,
+      "error_pp": 2.0081337525488814,
+      "forecast_seats": 1,
+      "observed_seats": 0,
+      "error_seats": 1
+    },
+    {
+      "party": "Podemos, listas propias",
+      "model": "PULSO",
+      "forecast_pct": 2.3329455208930616,
+      "observed_pct": 0.32481176834418035,
+      "error_pp": 2.0081337525488814,
+      "forecast_seats": 1,
+      "observed_seats": 0,
+      "error_seats": 1
+    },
+    {
+      "party": "Podemos, listas propias",
+      "model": "CIS_GAD3",
+      "forecast_pct": 2.4903882738028855,
+      "observed_pct": 0.32481176834418035,
+      "error_pp": 2.1655765054587053,
+      "forecast_seats": 1,
+      "observed_seats": 0,
+      "error_seats": 1
+    },
+    {
+      "party": "Podemos, listas propias",
+      "model": "CIS_40DB",
+      "forecast_pct": 2.1349561681133236,
+      "observed_pct": 0.32481176834418035,
+      "error_pp": 1.8101443997691433,
+      "forecast_seats": 1,
+      "observed_seats": 0,
+      "error_seats": 1
+    },
+    {
+      "party": "ERC",
+      "model": "ATLAS",
+      "forecast_pct": 1.9639093234550813,
+      "observed_pct": 3.0028413385831922,
+      "error_pp": -1.038932015128111,
+      "forecast_seats": 7,
+      "observed_seats": 11,
+      "error_seats": -4
+    },
+    {
+      "party": "ERC",
+      "model": "PULSO",
+      "forecast_pct": 1.9639093234550813,
+      "observed_pct": 3.0028413385831922,
+      "error_pp": -1.038932015128111,
+      "forecast_seats": 7,
+      "observed_seats": 11,
+      "error_seats": -4
+    },
+    {
+      "party": "ERC",
+      "model": "CIS_GAD3",
+      "forecast_pct": 2.0244236123978596,
+      "observed_pct": 3.0028413385831922,
+      "error_pp": -0.9784177261853326,
+      "forecast_seats": 7,
+      "observed_seats": 11,
+      "error_seats": -4
+    },
+    {
+      "party": "ERC",
+      "model": "CIS_40DB",
+      "forecast_pct": 1.8180540454324947,
+      "observed_pct": 3.0028413385831922,
+      "error_pp": -1.1847872931506975,
+      "forecast_seats": 6,
+      "observed_seats": 11,
+      "error_seats": -5
+    },
+    {
+      "party": "Junts",
+      "model": "ATLAS",
+      "forecast_pct": 2.2604128143778626,
+      "observed_pct": 1.5160368630657761,
+      "error_pp": 0.7443759513120864,
+      "forecast_seats": 8,
+      "observed_seats": 5,
+      "error_seats": 3
+    },
+    {
+      "party": "Junts",
+      "model": "PULSO",
+      "forecast_pct": 2.2604128143778626,
+      "observed_pct": 1.5160368630657761,
+      "error_pp": 0.7443759513120864,
+      "forecast_seats": 8,
+      "observed_seats": 5,
+      "error_seats": 3
+    },
+    {
+      "party": "Junts",
+      "model": "CIS_GAD3",
+      "forecast_pct": 2.3279862217223717,
+      "observed_pct": 1.5160368630657761,
+      "error_pp": 0.8119493586565956,
+      "forecast_seats": 9,
+      "observed_seats": 5,
+      "error_seats": 4
+    },
+    {
+      "party": "Junts",
+      "model": "CIS_40DB",
+      "forecast_pct": 2.0925688891644527,
+      "observed_pct": 1.5160368630657761,
+      "error_pp": 0.5765320260986766,
+      "forecast_seats": 8,
+      "observed_seats": 5,
+      "error_seats": 3
+    },
+    {
+      "party": "EH Bildu",
+      "model": "ATLAS",
+      "forecast_pct": 1.5102578102358555,
+      "observed_pct": 1.8178550786890275,
+      "error_pp": -0.30759726845317203,
+      "forecast_seats": 7,
+      "observed_seats": 7,
+      "error_seats": 0
+    },
+    {
+      "party": "EH Bildu",
+      "model": "PULSO",
+      "forecast_pct": 1.5102578102358555,
+      "observed_pct": 1.8178550786890275,
+      "error_pp": -0.30759726845317203,
+      "forecast_seats": 8,
+      "observed_seats": 7,
+      "error_seats": 1
+    },
+    {
+      "party": "EH Bildu",
+      "model": "CIS_GAD3",
+      "forecast_pct": 1.5731250001510872,
+      "observed_pct": 1.8178550786890275,
+      "error_pp": -0.24473007853794027,
+      "forecast_seats": 8,
+      "observed_seats": 7,
+      "error_seats": 1
+    },
+    {
+      "party": "EH Bildu",
+      "model": "CIS_40DB",
+      "forecast_pct": 1.4655604912380535,
+      "observed_pct": 1.8178550786890275,
+      "error_pp": -0.352294587450974,
+      "forecast_seats": 8,
+      "observed_seats": 7,
+      "error_seats": 1
+    },
+    {
+      "party": "EAJ-PNV",
+      "model": "ATLAS",
+      "forecast_pct": 1.3083713114041995,
+      "observed_pct": 0.9086677351746462,
+      "error_pp": 0.3997035762295533,
+      "forecast_seats": 6,
+      "observed_seats": 3,
+      "error_seats": 3
+    },
+    {
+      "party": "EAJ-PNV",
+      "model": "PULSO",
+      "forecast_pct": 1.3083713114041995,
+      "observed_pct": 0.9086677351746462,
+      "error_pp": 0.3997035762295533,
+      "forecast_seats": 6,
+      "observed_seats": 3,
+      "error_seats": 3
+    },
+    {
+      "party": "EAJ-PNV",
+      "model": "CIS_GAD3",
+      "forecast_pct": 1.3559190607391947,
+      "observed_pct": 0.9086677351746462,
+      "error_pp": 0.4472513255645485,
+      "forecast_seats": 6,
+      "observed_seats": 3,
+      "error_seats": 3
+    },
+    {
+      "party": "EAJ-PNV",
+      "model": "CIS_40DB",
+      "forecast_pct": 1.2748229222019436,
+      "observed_pct": 0.9086677351746462,
+      "error_pp": 0.36615518702729744,
+      "forecast_seats": 6,
+      "observed_seats": 3,
+      "error_seats": 3
+    },
+    {
+      "party": "BNG",
+      "model": "ATLAS",
+      "forecast_pct": 0.9194301655271944,
+      "observed_pct": 1.0147279272409762,
+      "error_pp": -0.09529776171378179,
+      "forecast_seats": 3,
+      "observed_seats": 3,
+      "error_seats": 0
+    },
+    {
+      "party": "BNG",
+      "model": "PULSO",
+      "forecast_pct": 0.9194301655271944,
+      "observed_pct": 1.0147279272409762,
+      "error_pp": -0.09529776171378179,
+      "forecast_seats": 3,
+      "observed_seats": 3,
+      "error_seats": 0
+    },
+    {
+      "party": "BNG",
+      "model": "CIS_GAD3",
+      "forecast_pct": 1.0200030613005364,
+      "observed_pct": 1.0147279272409762,
+      "error_pp": 0.00527513405956026,
+      "forecast_seats": 5,
+      "observed_seats": 3,
+      "error_seats": 2
+    },
+    {
+      "party": "BNG",
+      "model": "CIS_40DB",
+      "forecast_pct": 0.8744283986791462,
+      "observed_pct": 1.0147279272409762,
+      "error_pp": -0.14029952856182992,
+      "forecast_seats": 3,
+      "observed_seats": 3,
+      "error_seats": 0
+    },
+    {
+      "party": "Coalición Canaria–Municipalistas",
+      "model": "ATLAS",
+      "forecast_pct": 0.7092750734505769,
+      "observed_pct": 0.4562161222873838,
+      "error_pp": 0.25305895116319316,
+      "forecast_seats": 2,
+      "observed_seats": 2,
+      "error_seats": 0
+    },
+    {
+      "party": "Coalición Canaria–Municipalistas",
+      "model": "PULSO",
+      "forecast_pct": 0.7092750734505769,
+      "observed_pct": 0.4562161222873838,
+      "error_pp": 0.25305895116319316,
+      "forecast_seats": 2,
+      "observed_seats": 2,
+      "error_seats": 0
+    },
+    {
+      "party": "Coalición Canaria–Municipalistas",
+      "model": "CIS_GAD3",
+      "forecast_pct": 0.7418042319437014,
+      "observed_pct": 0.4562161222873838,
+      "error_pp": 0.2855881096563176,
+      "forecast_seats": 2,
+      "observed_seats": 2,
+      "error_seats": 0
+    },
+    {
+      "party": "Coalición Canaria–Municipalistas",
+      "model": "CIS_40DB",
+      "forecast_pct": 0.6561653503549864,
+      "observed_pct": 0.4562161222873838,
+      "error_pp": 0.19994922806760257,
+      "forecast_seats": 2,
+      "observed_seats": 2,
+      "error_seats": 0
+    },
+    {
+      "party": "UPC: NC–Podemos–IU–Sumar",
+      "model": "ATLAS",
+      "forecast_pct": 0.4647747520636302,
+      "observed_pct": 0.2734377029720077,
+      "error_pp": 0.19133704909162252,
+      "forecast_seats": 1,
+      "observed_seats": 0,
+      "error_seats": 1
+    },
+    {
+      "party": "UPC: NC–Podemos–IU–Sumar",
+      "model": "PULSO",
+      "forecast_pct": 0.4647747520636302,
+      "observed_pct": 0.2734377029720077,
+      "error_pp": 0.19133704909162252,
+      "forecast_seats": 1,
+      "observed_seats": 0,
+      "error_seats": 1
+    },
+    {
+      "party": "UPC: NC–Podemos–IU–Sumar",
+      "model": "CIS_GAD3",
+      "forecast_pct": 0.48953392323009953,
+      "observed_pct": 0.2734377029720077,
+      "error_pp": 0.21609622025809183,
+      "forecast_seats": 1,
+      "observed_seats": 0,
+      "error_seats": 1
+    },
+    {
+      "party": "UPC: NC–Podemos–IU–Sumar",
+      "model": "CIS_40DB",
+      "forecast_pct": 0.43147081274910687,
+      "observed_pct": 0.2734377029720077,
+      "error_pp": 0.15803310977709917,
+      "forecast_seats": 1,
+      "observed_seats": 0,
+      "error_seats": 1
+    },
+    {
+      "party": "Adelante Andalucía",
+      "model": "ATLAS",
+      "forecast_pct": 0.5985438537727843,
+      "observed_pct": 1.913809418760102,
+      "error_pp": -1.3152655649873177,
+      "forecast_seats": 0,
+      "observed_seats": 4,
+      "error_seats": -4
+    },
+    {
+      "party": "Adelante Andalucía",
+      "model": "PULSO",
+      "forecast_pct": 0.5985438537727843,
+      "observed_pct": 1.913809418760102,
+      "error_pp": -1.3152655649873177,
+      "forecast_seats": 0,
+      "observed_seats": 4,
+      "error_seats": -4
+    },
+    {
+      "party": "Adelante Andalucía",
+      "model": "CIS_GAD3",
+      "forecast_pct": 0.6308100604900061,
+      "observed_pct": 1.913809418760102,
+      "error_pp": -1.282999358270096,
+      "forecast_seats": 0,
+      "observed_seats": 4,
+      "error_seats": -4
+    },
+    {
+      "party": "Adelante Andalucía",
+      "model": "CIS_40DB",
+      "forecast_pct": 0.5375487535190518,
+      "observed_pct": 1.913809418760102,
+      "error_pp": -1.37626066524105,
+      "forecast_seats": 0,
+      "observed_seats": 4,
+      "error_seats": -4
+    },
+    {
+      "party": "SALF",
+      "model": "ATLAS",
+      "forecast_pct": 1.0699478549112702,
+      "observed_pct": 1.6352392579017316,
+      "error_pp": -0.5652914029904614,
+      "forecast_seats": 0,
+      "observed_seats": 0,
+      "error_seats": 0
+    },
+    {
+      "party": "SALF",
+      "model": "PULSO",
+      "forecast_pct": 1.0699478549112702,
+      "observed_pct": 1.6352392579017316,
+      "error_pp": -0.5652914029904614,
+      "forecast_seats": 0,
+      "observed_seats": 0,
+      "error_seats": 0
+    },
+    {
+      "party": "SALF",
+      "model": "CIS_GAD3",
+      "forecast_pct": 1.135183648655789,
+      "observed_pct": 1.6352392579017316,
+      "error_pp": -0.5000556092459427,
+      "forecast_seats": 0,
+      "observed_seats": 0,
+      "error_seats": 0
+    },
+    {
+      "party": "SALF",
+      "model": "CIS_40DB",
+      "forecast_pct": 0.9735443691180727,
+      "observed_pct": 1.6352392579017316,
+      "error_pp": -0.6616948887836589,
+      "forecast_seats": 0,
+      "observed_seats": 0,
+      "error_seats": 0
+    },
+    {
+      "party": "PACMA",
+      "model": "ATLAS",
+      "forecast_pct": 0.6121926484674626,
+      "observed_pct": 0.2960848501331134,
+      "error_pp": 0.31610779833434915,
+      "forecast_seats": 0,
+      "observed_seats": 0,
+      "error_seats": 0
+    },
+    {
+      "party": "PACMA",
+      "model": "PULSO",
+      "forecast_pct": 0.6121926484674626,
+      "observed_pct": 0.2960848501331134,
+      "error_pp": 0.31610779833434915,
+      "forecast_seats": 0,
+      "observed_seats": 0,
+      "error_seats": 0
+    },
+    {
+      "party": "PACMA",
+      "model": "CIS_GAD3",
+      "forecast_pct": 0.6481730037072144,
+      "observed_pct": 0.2960848501331134,
+      "error_pp": 0.352088153574101,
+      "forecast_seats": 0,
+      "observed_seats": 0,
+      "error_seats": 0
+    },
+    {
+      "party": "PACMA",
+      "model": "CIS_40DB",
+      "forecast_pct": 0.558398229646144,
+      "observed_pct": 0.2960848501331134,
+      "error_pp": 0.26231337951303063,
+      "forecast_seats": 0,
+      "observed_seats": 0,
+      "error_seats": 0
+    },
+    {
+      "party": "Teruel Existe",
+      "model": "ATLAS",
+      "forecast_pct": 0.045921156418078514,
+      "observed_pct": 0.024266062940688404,
+      "error_pp": 0.02165509347739011,
+      "forecast_seats": 0,
+      "observed_seats": 0,
+      "error_seats": 0
+    },
+    {
+      "party": "Teruel Existe",
+      "model": "PULSO",
+      "forecast_pct": 0.045921156418078514,
+      "observed_pct": 0.024266062940688404,
+      "error_pp": 0.02165509347739011,
+      "forecast_seats": 0,
+      "observed_seats": 0,
+      "error_seats": 0
+    },
+    {
+      "party": "Teruel Existe",
+      "model": "CIS_GAD3",
+      "forecast_pct": 0.04934449351577745,
+      "observed_pct": 0.024266062940688404,
+      "error_pp": 0.025078430575089048,
+      "forecast_seats": 1,
+      "observed_seats": 0,
+      "error_seats": 1
+    },
+    {
+      "party": "Teruel Existe",
+      "model": "CIS_40DB",
+      "forecast_pct": 0.04237650430497355,
+      "observed_pct": 0.024266062940688404,
+      "error_pp": 0.018110441364285145,
+      "forecast_seats": 0,
+      "observed_seats": 0,
+      "error_seats": 0
+    }
+  ],
+  "blocks": {
+    "ATLAS": {
+      "predicted": 177,
+      "observed": 186,
+      "error": -9,
+      "band": [
+        174,
+        180
+      ],
+      "observed_inside_presentation_band": false
+    },
+    "PULSO": {
+      "predicted": 172,
+      "observed": 186,
+      "error": -14,
+      "band": [
+        169,
+        175
+      ],
+      "observed_inside_presentation_band": false
+    },
+    "CIS_GAD3": {
+      "predicted": 174,
+      "observed": 186,
+      "error": -12,
+      "band": [
+        171,
+        177
+      ],
+      "observed_inside_presentation_band": false
+    },
+    "CIS_40DB": {
+      "predicted": 183,
+      "observed": 186,
+      "error": -3,
+      "band": [
+        180,
+        186
+      ],
+      "observed_inside_presentation_band": true
+    }
+  },
+  "forecast_rows": 52,
+  "observed_rows": 48
+}

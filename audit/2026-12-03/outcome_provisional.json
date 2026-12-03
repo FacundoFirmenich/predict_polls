@@ -1,0 +1,324 @@
+{
+  "status": "PROVISIONAL_CER_NOT_FINAL_CERA",
+  "source_url": "https://resultados-elecciones.rtve.es/generales/2026/congreso/",
+  "primary_origin": "Ministerio del Interior, as attributed by RTVE; direct portal HTTP403",
+  "source_checked_utc": "2026-12-03T17:12:55.917608+00:00",
+  "source_sha256": "e5556111a302b8d3415fc4c13d6cf4b8b4f22c0579cfd84aa66197ef8682a692",
+  "valid_votes": 28290539,
+  "blank_votes": 359232,
+  "invalid_votes": 303309,
+  "voters": 28593848,
+  "reporting_census": 35957796,
+  "parties": [
+    {
+      "name": "PP",
+      "seats": 132,
+      "votes": 9203551,
+      "reported_pct": 32.5
+    },
+    {
+      "name": "PSOE",
+      "seats": 116,
+      "votes": 8168941,
+      "reported_pct": 28.9
+    },
+    {
+      "name": "VOX",
+      "seats": 52,
+      "votes": 4555225,
+      "reported_pct": 16.1
+    },
+    {
+      "name": "F. AMPLIO",
+      "seats": 10,
+      "votes": 1434767,
+      "reported_pct": 5.1
+    },
+    {
+      "name": "ERC",
+      "seats": 11,
+      "votes": 849520,
+      "reported_pct": 3
+    },
+    {
+      "name": "AA",
+      "seats": 4,
+      "votes": 541427,
+      "reported_pct": 1.9
+    },
+    {
+      "name": "EH BILDU",
+      "seats": 7,
+      "votes": 514281,
+      "reported_pct": 1.8
+    },
+    {
+      "name": "SALF",
+      "seats": 0,
+      "votes": 462618,
+      "reported_pct": 1.6
+    },
+    {
+      "name": "JUNTS",
+      "seats": 5,
+      "votes": 428895,
+      "reported_pct": 1.5
+    },
+    {
+      "name": "COMP-FV",
+      "seats": 3,
+      "votes": 395727,
+      "reported_pct": 1.4
+    },
+    {
+      "name": "BNG",
+      "seats": 3,
+      "votes": 287072,
+      "reported_pct": 1
+    },
+    {
+      "name": "PNV",
+      "seats": 3,
+      "votes": 257067,
+      "reported_pct": 0.9
+    },
+    {
+      "name": "CCA",
+      "seats": 2,
+      "votes": 129066,
+      "reported_pct": 0.5
+    },
+    {
+      "name": "UPN-PP",
+      "seats": 2,
+      "votes": 118540,
+      "reported_pct": 0.4
+    },
+    {
+      "name": "PODEMOS",
+      "seats": 0,
+      "votes": 91891,
+      "reported_pct": 0.3
+    },
+    {
+      "name": "FO",
+      "seats": 0,
+      "votes": 89676,
+      "reported_pct": 0.3
+    },
+    {
+      "name": "PACMA",
+      "seats": 0,
+      "votes": 83764,
+      "reported_pct": 0.3
+    },
+    {
+      "name": "UPC",
+      "seats": 0,
+      "votes": 77357,
+      "reported_pct": 0.3
+    },
+    {
+      "name": "ALHORA",
+      "seats": 0,
+      "votes": 54128,
+      "reported_pct": 0.2
+    },
+    {
+      "name": "D21",
+      "seats": 0,
+      "votes": 53262,
+      "reported_pct": 0.2
+    },
+    {
+      "name": "PCTE",
+      "seats": 0,
+      "votes": 31586,
+      "reported_pct": 0.1
+    },
+    {
+      "name": "PUM+J",
+      "seats": 0,
+      "votes": 21420,
+      "reported_pct": 0.1
+    },
+    {
+      "name": "EB",
+      "seats": 0,
+      "votes": 14097,
+      "reported_pct": 0
+    },
+    {
+      "name": "Falange",
+      "seats": 0,
+      "votes": 7853,
+      "reported_pct": 0
+    },
+    {
+      "name": "DRAGO",
+      "seats": 0,
+      "votes": 7298,
+      "reported_pct": 0
+    },
+    {
+      "name": "TERUEL EXISTE",
+      "seats": 0,
+      "votes": 6865,
+      "reported_pct": 0
+    },
+    {
+      "name": "IE",
+      "seats": 0,
+      "votes": 6686,
+      "reported_pct": 0
+    },
+    {
+      "name": "GBAI",
+      "seats": 0,
+      "votes": 6090,
+      "reported_pct": 0
+    },
+    {
+      "name": "NEX",
+      "seats": 0,
+      "votes": 4646,
+      "reported_pct": 0
+    },
+    {
+      "name": "SY",
+      "seats": 0,
+      "votes": 4248,
+      "reported_pct": 0
+    },
+    {
+      "name": "PREPAL",
+      "seats": 0,
+      "votes": 3102,
+      "reported_pct": 0
+    },
+    {
+      "name": "VLC",
+      "seats": 0,
+      "votes": 2953,
+      "reported_pct": 0
+    },
+    {
+      "name": "AUTÓNOMOS",
+      "seats": 0,
+      "votes": 2655,
+      "reported_pct": 0
+    },
+    {
+      "name": "PH",
+      "seats": 0,
+      "votes": 2307,
+      "reported_pct": 0
+    },
+    {
+      "name": "AGENDA",
+      "seats": 0,
+      "votes": 2214,
+      "reported_pct": 0
+    },
+    {
+      "name": "LIB",
+      "seats": 0,
+      "votes": 2045,
+      "reported_pct": 0
+    },
+    {
+      "name": "3E",
+      "seats": 0,
+      "votes": 1648,
+      "reported_pct": 0
+    },
+    {
+      "name": "A. MALAGUEÑA",
+      "seats": 0,
+      "votes": 1501,
+      "reported_pct": 0
+    },
+    {
+      "name": "FIA",
+      "seats": 0,
+      "votes": 1199,
+      "reported_pct": 0
+    },
+    {
+      "name": "PCPC",
+      "seats": 0,
+      "votes": 963,
+      "reported_pct": 0
+    },
+    {
+      "name": "P.ALANTRE",
+      "seats": 0,
+      "votes": 728,
+      "reported_pct": 0
+    },
+    {
+      "name": "RRB",
+      "seats": 0,
+      "votes": 634,
+      "reported_pct": 0
+    },
+    {
+      "name": "PANCAL",
+      "seats": 0,
+      "votes": 497,
+      "reported_pct": 0
+    },
+    {
+      "name": "EGUZKILORE",
+      "seats": 0,
+      "votes": 412,
+      "reported_pct": 0
+    },
+    {
+      "name": "PUEDE",
+      "seats": 0,
+      "votes": 338,
+      "reported_pct": 0
+    },
+    {
+      "name": "CNV",
+      "seats": 0,
+      "votes": 256,
+      "reported_pct": 0
+    },
+    {
+      "name": "PFAC",
+      "seats": 0,
+      "votes": 150,
+      "reported_pct": 0
+    },
+    {
+      "name": "PDSJE",
+      "seats": 0,
+      "votes": 141,
+      "reported_pct": 0
+    }
+  ],
+  "matching_indices": {
+    "PP": 0,
+    "UPN-PP": 1,
+    "PSOE": 2,
+    "VOX": 3,
+    "F. AMPLIO": 4,
+    "COMP-FV": 5,
+    "PODEMOS": 6,
+    "ERC": 7,
+    "JUNTS": 8,
+    "EH BILDU": 9,
+    "PNV": 10,
+    "BNG": 11,
+    "CCA": 12,
+    "UPC": 13,
+    "AA": 14,
+    "SALF": 15,
+    "PACMA": 16,
+    "TERUEL EXISTE": 17
+  },
+  "matching_limit": "Only explicitly matched 18 candidacy groups are scored. Other observed and forecast categories are retained separately; missing alignment is not imputed zero.",
+  "turnout_source_warning": "RTVE repeats inconsistent labels in a secondary participation widget; use top technical count and validate voters = census - abstainers. Census differs from forecast modified INE list by4254 electors; not silently reconciled."
+}
