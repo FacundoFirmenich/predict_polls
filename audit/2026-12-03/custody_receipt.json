@@ -1,0 +1,106 @@
+{
+  "checked_utc": "2026-12-03T17:12:55.917608+00:00",
+  "operation": "Provisional outcome audit of frozen 29N public forecasts",
+  "data_commit": "5a8392e3712b2b0015de3b8b7f7b85dc0c25d916",
+  "branch": "audit/2026-12-03-provisional-29n",
+  "main_and_frozen_files": {
+    "main_sha": "3ba262faaefe7343ef8a458daf8d33f50ae6c2c0",
+    "main_unchanged": true,
+    "all_old_tree_entries_identical": true,
+    "new_paths": [
+      "audit",
+      "audit/2026-12-03",
+      "audit/2026-12-03/README.md",
+      "audit/2026-12-03/errors_comparable.csv",
+      "audit/2026-12-03/evaluate.mjs",
+      "audit/2026-12-03/evaluation.json",
+      "audit/2026-12-03/outcome_provisional.json",
+      "audit/2026-12-03/published_forecasts.json",
+      "audit/2026-12-03/source_check.json"
+    ]
+  },
+  "verified_full_readbacks": [
+    {
+      "name": "README.md",
+      "git_blob_sha": "64e8f9f9b67d1c739cb369d45eb3b71ea3f101ec",
+      "full_readback_equal": true,
+      "characters": 4418
+    },
+    {
+      "name": "outcome_provisional.json",
+      "git_blob_sha": "e7d29c2585499e1f1255c275d9e77303670e0b94",
+      "full_readback_equal": true,
+      "characters": 6110
+    },
+    {
+      "name": "published_forecasts.json",
+      "git_blob_sha": "3d4ba81e39177f37473f07f816b7c98ac3f579a5",
+      "full_readback_equal": true,
+      "characters": 10015
+    },
+    {
+      "name": "errors_comparable.csv",
+      "git_blob_sha": "c147ee65da3836137072cb040f711afd66c6d456",
+      "full_readback_equal": true,
+      "characters": 6600
+    },
+    {
+      "name": "source_check.json",
+      "git_blob_sha": "bc7f754756e0595888d22fc47ee04822b5727f2e",
+      "full_readback_equal": true,
+      "characters": 18034
+    },
+    {
+      "name": "evaluation.json",
+      "git_blob_sha": "be32053899b2992cb428ff8b675b6d1dbfce7448",
+      "full_readback_equal": true,
+      "characters": 20630
+    },
+    {
+      "name": "evaluate.mjs",
+      "git_blob_sha": "09546936c3d9710dce11484ec8013f5bb5354b21",
+      "full_readback_equal": true,
+      "characters": 2220
+    }
+  ],
+  "drive_source_checks": [
+    {
+      "id": "1AfUVsRiZmKFUo2XX0dr7jd_yHVkMB4gl",
+      "bytes": 2057985,
+      "sha256": "e5556111a302b8d3415fc4c13d6cf4b8b4f22c0579cfd84aa66197ef8682a692",
+      "provider_checksum_matches_download": true,
+      "second_full_readback": false
+    },
+    {
+      "id": "1rVekpZxi0-rOfESGMCGgZs5Fjj6tKNpr",
+      "bytes": 314914,
+      "sha256": "36400138e20fe52ffab465ce9fbda0c060c2af38fdca4b0e1edf85413b92d861",
+      "provider_checksum_matches_download": true,
+      "second_full_readback": false
+    }
+  ],
+  "drive_new_audit_matrix_backup": "PENDING_LOCAL_DISK_BLOCK",
+  "local_complete_receipt": "FAILED_ERRNO28_ZERO_BYTE_FILE_NOT_VALID_EVIDENCE",
+  "node_kernel_and_native_exec": "ERROR112_DISK_FULL",
+  "last_observed_local_free_bytes": 131072,
+  "local_new_source_files_created_bytes": 2378820,
+  "deleted_files": 0,
+  "remaining": [
+    "Admit all study3586 documents",
+    "Admit official general scrutiny, CERA and52constituencies",
+    "Evaluate provisional versus final denominators",
+    "Back up complete new audit toDrive",
+    "Resolve inaccessible former research branch without altering public frozen main"
+  ],
+  "automation_update_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Failed to update automation."
+      }
+    ],
+    "isError": true
+  },
+  "no_refit_after_outcome": true,
+  "inferential_limit": "One election, provisionalCER compared with forecasts including CERA18%; no calibrated coverage, causal attribution or general superiority."
+}
